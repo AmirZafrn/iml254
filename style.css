@@ -81,3 +81,13 @@ table.timeline td.dot{padding:26px 0 0 0}
 .school{display:block;width:260px;height:160px;object-fit:cover;margin-top:10px;
   border:3px solid #fff;border-radius:6px;box-shadow:6px 6px 0 #0a4fd0}
 video.aboutvid{float:left;width:260px;max-width:100%;max-height:none;margin:0 18px 8px 0;border:3px solid #1fd7ff;box-shadow:6px 6px 0 #0a4fd0}
+.stripes{position:fixed;right:0;bottom:0;width:70%;height:auto;z-index:-1;pointer-events:none}
+.stage{position:relative;width:100%;height:0;padding-bottom:55%}
+.stage>*{position:absolute;margin:0}
+.radar{right:2%;top:0;width:36%;height:auto;filter:drop-shadow(0 0 10px #1fd7ff);animation:pulse 3s ease-in-out infinite}
+.acadlabel{left:0;top:10%;width:80%;height:auto}
+.mark{left:4%;top:66%;font:italic 900 24px Impact,"Arial Black",sans-serif;color:#fff;opacity:.15;line-height:1.1}
+.status{left:4%;top:90%;font:11px "Courier New",monospace;color:#1fd7ff;letter-spacing:1px}
+@keyframes pulse{50%{transform:scale(1.07);opacity:.8}}
+@media (prefers-reduced-motion:reduce){.radar{animation:none}}
+@media (max-width:700px){.stripes{width:100%}}
